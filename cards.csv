@@ -77,7 +77,7 @@ Edition,Quantity,Type,Name,Cost,Rubles,Points,Other,Abbrev.
 2,2,trading worker,Weaving Mill,8,6,0,replaces Shepherd,tw8
 2,3,trading worker,Fur Shop,10,3,2,replaces Fur Trapper,tw10
 2,3,trading worker,Wharf,12,6,1,replaces Ship Builder,tw12
-2,1,trading building,Mariinskij Theater,15,0,0,1 point per aristocrat card,tb15m
+2,1,trading building,Mariinsky Theater,15,0,0,1 point per aristocrat card,tb15m
 2,1,trading building,Bank,13,5,1,,tb13
 2,1,trading building,Peterhof,14,4,2,,tb14
 2,1,trading building,St. Isaac's Cathedral,15,3,3,,tb15
