@@ -1,0 +1,239 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MCTSCardBalanceAnalyzer",
+            "request": "launch",
+            "mainClass": "MCTSCardBalanceAnalyzer",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "MaiNeCardBalanceAnalyzer",
+            "request": "launch",
+            "mainClass": "MaiNeCardBalanceAnalyzer",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "MaiNeQData",
+            "request": "launch",
+            "mainClass": "MaiNeQData",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "CardBalanceAnalyzer",
+            "request": "launch",
+            "mainClass": "CardBalanceAnalyzer",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "MaiNeDataMCTS",
+            "request": "launch",
+            "mainClass": "MaiNeDataMCTS",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "GenQTraining",
+            "request": "launch",
+            "mainClass": "GenQTraining",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "QLR",
+            "request": "launch",
+            "mainClass": "QLR",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "Q2",
+            "request": "launch",
+            "mainClass": "Q2",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "Q",
+            "request": "launch",
+            "mainClass": "Q",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "TestCompilation",
+            "request": "launch",
+            "mainClass": "TestCompilation",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "QTrainer",
+            "request": "launch",
+            "mainClass": "QTrainer",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "AlphaZeroMain",
+            "request": "launch",
+            "mainClass": "AlphaZeroMain",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "MaiNeStateFeaturesLR",
+            "request": "launch",
+            "mainClass": "MaiNeStateFeaturesLR",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "UtilityPredictor",
+            "request": "launch",
+            "mainClass": "UtilityPredictor",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "MaiNeStateFeaturesNN",
+            "request": "launch",
+            "mainClass": "MaiNeStateFeaturesNN",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "MaineNNComb",
+            "request": "launch",
+            "mainClass": "MaineNNComb",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "SPRoundsRemainingTest",
+            "request": "launch",
+            "mainClass": "SPRoundsRemainingTest",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "MaiNePredRounds",
+            "request": "launch",
+            "mainClass": "MaiNePredRounds",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "MaiNeRoundsRemaining",
+            "request": "launch",
+            "mainClass": "MaiNeRoundsRemaining",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}",
+            "vmArgs": "--enable-native-access=ALL-UNNAMED"
+        },
+        {
+            "type": "java",
+            "name": "AIDanSPStateFeaturesLR2",
+            "request": "launch",
+            "mainClass": "AIDanSPStateFeaturesLR2",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "JFMTFeatures",
+            "request": "launch",
+            "mainClass": "JFMTFeatures",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "MaiNeLR2",
+            "request": "launch",
+            "mainClass": "MaiNeLR2",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "MiMaStateFeatures",
+            "request": "launch",
+            "mainClass": "MiMaStateFeatures",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "SPCard",
+            "request": "launch",
+            "mainClass": "SPCard",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "SPPrintRandomGameTest",
+            "request": "launch",
+            "mainClass": "SPPrintRandomGameTest",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "SPRoundsRemaining",
+            "request": "launch",
+            "mainClass": "SPRoundsRemaining",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "SPSimulateGame",
+            "request": "launch",
+            "mainClass": "SPSimulateGame",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "SPState",
+            "request": "launch",
+            "mainClass": "SPState",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "SPStateFeaturesLR1",
+            "request": "launch",
+            "mainClass": "SPStateFeaturesLR1",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "SPStateFeaturesNN1",
+            "request": "launch",
+            "mainClass": "SPStateFeaturesNN1",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "SPTournament",
+            "request": "launch",
+            "mainClass": "SPTournament",
+            "projectName": "saint-petersburg"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "cs391.App",
+            "projectName": "saint-petersburg"
+        }
+    ]
+}
