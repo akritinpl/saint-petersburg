@@ -1,0 +1,21 @@
+"TOURNAMENT RESULTS:"
+"First Player (Win:Loss) Ratios:"
+,"Second Player"
+"First Player","0-MaiNeQ","1-SPMCTSPlayer","2-AiDanExpectiminimaxPlayer","3-OKTurnBasedFeaturesPlayer","4-MiMaPlayer"
+"0-MaiNeQ",,"(10:0)","(10:0)","(10:0)","(10:0)"
+"1-SPMCTSPlayer",,,"(10:0)","(10:0)","(10:0)"
+"2-AiDanExpectiminimaxPlayer",,,,"(10:0)","(3:7)"
+"3-OKTurnBasedFeaturesPlayer",,,,,"(0:10)"
+"4-MiMaPlayer",,,,,
+
+
+"SUMMARY STATISTICS"
+"The winner of this table is determined by most winning matches."
+"Ties are broken according to total game wins."
+"Further ties are broken according to total points across all games."
+,"Match Wins","Total Game Wins","Total Points"
+0-MaiNeQ,4,40,4231
+1-SPMCTSPlayer,3,30,3789
+2-AiDanExpectiminimaxPlayer,1,13,1766
+3-OKTurnBasedFeaturesPlayer,0,0,1
+4-MiMaPlayer,2,17,2504

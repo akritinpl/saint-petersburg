@@ -94,13 +94,13 @@ public class SPSimulateGame {
 		// Against itself:
 		// SPGameTranscript transcript = simulateGame(new SPPlayerFlatMC(), new SPPlayerFlatMC());
 		
-		SPGameTranscript transcript = simulateGame(new SPMCTSPlayer(), new SPPlayerFlatMC());
+		// SPGameTranscript transcript = simulateGame(new SPMCTSPlayer(), new SPPlayerFlatMC());
 		// SPGameTranscript transcript = simulateGame(new TWNMCTSPlayer2(), new SPPlayerFlatMC());
-		// SPGameTranscript transcript = simulateGame(new TWNMCTSPlayer(), new TWNMCTSPlayer());
-		boolean toFile = true; // Change to true to write to a file
-		
-		if (toFile) {
+		//SPGameTranscript transcript = simulateGame(new TWNMCTSPlayer(), new TWNMCTSPlayer());
+		SPGameTranscript transcript = simulateGame(60000, new TWNMCTSPlayer(), new TWNMCTSPlayer());
 
+		boolean toFile = true; // Change to true to write to a file
+		if (toFile) {
 			try (PrintStream out = new PrintStream("game_transcript.txt")) {
 				printGameTranscript(transcript, out);
 			} catch (Exception e) {

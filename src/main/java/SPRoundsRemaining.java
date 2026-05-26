@@ -125,7 +125,7 @@ public class SPRoundsRemaining {
             SPPlayerFlatMC player1 = new SPPlayerFlatMC();
             player1.numSimulationsPerAction = 100;
             //player1.playoutTerminationDepth = 2;
-            SPPlayerFlatMC player2 = new SPPlayerFlatMC();
+            MaiNePlayer player2 = new MaiNePlayer();
             player2.numSimulationsPerAction = 100;
             //player2.playoutTerminationDepth = 2;
 

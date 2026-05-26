@@ -52,9 +52,10 @@ public class SPSimulateGame {
 	public static void main(String[] args) {
 		// Against random player using no hand:
 //		SPGameTranscript transcript = simulateGame(new SPPlayerFlatMC(), new SPRandomNoHandPlayer());
+		SPGameTranscript transcript = simulateGame(new SPMCTSPlayer(), new MaiNeQ());
  
 		// Against itself:
-		SPGameTranscript transcript = simulateGame(new SPPlayerFlatMC(), new SPPlayerFlatMC());
+		// SPGameTranscript transcript = simulateGame(new SPPlayerFlatMC(), new SPPlayerFlatMC());
 		
 		boolean toFile = true; // Change to true to write to a file
 		if (toFile) {

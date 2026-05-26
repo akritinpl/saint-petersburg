@@ -1,0 +1,50 @@
+card_name,win_rate_when_bought,avg_q_value,times_purchased,games_bought_in,avg_purchases_per_game,avg_purchase_round,most_common_phase,balance_score
+Mistress of Ceremonies,0.4444,0.5217,103165,9256,11.15,5.82,Building,88.87
+Ship Builder,0.4453,0.5163,267821,9993,26.80,5.52,Building,89.06
+Builder,0.4707,0.5167,36407,4840,7.52,6.02,Trading,94.13
+Czar and Carpenter,0.4675,0.5169,35515,5959,5.96,5.75,Building,93.51
+Fur Shop,0.4621,0.5131,73481,7252,10.13,6.00,Trading,92.42
+Administrator,0.4450,0.5161,252374,10017,25.19,5.36,Building,89.01
+Tax Man,0.4793,0.5153,27474,3428,8.01,7.01,Trading,95.86
+Hospital,0.4402,0.5182,104331,8278,12.60,5.64,Building,88.04
+Academy,0.4429,0.5222,29975,4030,7.44,5.65,Building,88.59
+Smolny Cathedral,0.4782,0.5104,28242,4291,6.58,5.93,Trading,95.64
+Czar,0.4847,0.5171,29097,3441,8.46,6.98,Trading,96.95
+Senator,0.4629,0.5181,36142,4582,7.89,6.31,Trading,92.58
+Fur Trapper,0.4452,0.5162,295889,10009,29.56,5.22,Building,89.04
+Market,0.4485,0.5123,188489,9681,19.47,5.61,Building,89.70
+Catherine the Great Palace,0.4739,0.5092,29381,4298,6.84,6.08,Trading,94.79
+Weaving Mill,0.4718,0.5139,49153,6085,8.08,5.75,Trading,94.36
+Theater,0.4549,0.5192,75415,7542,10.00,4.13,Building,90.98
+Warehouse Manager,0.4453,0.5179,221032,10010,22.08,5.81,Building,89.05
+Peterhof,0.4825,0.5089,28382,4247,6.68,6.03,Trading,96.49
+Author,0.4450,0.5107,306481,10017,30.60,4.94,Aristocrat,89.01
+Library,0.4481,0.5170,111534,8780,12.70,4.38,Building,89.61
+Gold Miner,0.4449,0.5196,302389,10015,30.19,4.85,Building,88.99
+Judge,0.4433,0.5213,104150,9326,11.17,5.79,Building,88.66
+Wharf,0.4621,0.5151,71231,7024,10.14,5.90,Trading,92.43
+Warehouse,0.4629,0.5101,32611,4824,6.76,5.45,Building,92.58
+Bank,0.4955,0.5096,28123,4230,6.65,5.97,Trading,99.10
+Harbor,0.4835,0.5105,28370,4358,6.51,5.79,Trading,96.70
+Secretary,0.4442,0.5192,178069,9941,17.91,5.90,Building,88.84
+Hermitage,0.4711,0.5110,27950,4277,6.53,5.88,Trading,94.22
+Potjomkin's Village,0.4574,0.5082,32621,5776,5.65,5.27,Building,91.48
+Winter Palace,0.4772,0.5114,29256,4405,6.64,5.96,Trading,95.44
+Mariinskij-Theater,0.4984,0.5052,22573,3100,7.28,7.03,Trading,99.68
+Minister of Foreign Affairs,0.4839,0.5166,32014,3939,8.13,6.71,Trading,96.78
+St. Isaac's Cathedral,0.4806,0.5088,28870,4347,6.64,5.97,Trading,96.11
+Observatory,0.4426,0.5214,79032,6554,12.06,6.70,Building,88.53
+Admiral,0.4624,0.5158,32317,4124,7.84,6.53,Trading,92.48
+Patriarch,0.4589,0.5191,34833,4291,8.12,6.50,Trading,91.77
+Firehouse,0.4511,0.5179,104118,8224,12.66,6.16,Building,90.22
+Pub,0.4506,0.5111,70896,8394,8.45,4.71,Building,90.11
+Customs House,0.4492,0.5163,188161,9527,19.75,6.04,Building,89.85
+Lumberjack,0.4450,0.5247,291554,10017,29.11,4.76,Worker,89.01
+Chamber Maid,0.4602,0.5182,35989,4850,7.42,6.01,Trading,92.04
+Carpenter Workshop,0.4799,0.5087,23116,3780,6.12,6.29,Trading,95.98
+Weapon Master,0.4609,0.5176,36337,4556,7.98,6.34,Trading,92.19
+Controller,0.4458,0.5193,141787,9775,14.51,5.89,Building,89.17
+Shepherd,0.4450,0.5162,304991,10014,30.46,4.98,Building,89.00
+Pope,0.4630,0.5180,36762,4743,7.75,6.25,Trading,92.60
+Gold Smelter,0.4834,0.5053,22104,3606,6.13,6.42,Trading,96.67
+Church of the Resurrection of Jesus Christ,0.4770,0.5089,30124,4413,6.83,6.08,Trading,95.40

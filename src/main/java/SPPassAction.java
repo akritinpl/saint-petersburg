@@ -2,7 +2,7 @@ import java.util.Arrays;
 import java.util.HashSet;
 import java.util.Set;
 
-public class SPPassAction extends SPAction {
+public class SPPassAction extends SPAction implements SPPossibleChanceAction {
 
 	SPPassAction(SPState state) {
 		super(state);
@@ -10,7 +10,7 @@ public class SPPassAction extends SPAction {
 
 	@Override
 	public SPState take(SPState state) {
-		state.playerPassed[state.playerTurn] = true; // mark player as having passed
+		state.playerPassed[player] = true; // mark player as having passed
 
 		// Check for end of phase
 		boolean allPassed = true;
@@ -49,11 +49,9 @@ public class SPPassAction extends SPAction {
 						if (card.name.equals("Observatory")) {
 							numObservatories++;
 						}
-						else if (card.name.startsWith("Mariinskij")) { // TODOL - Check on edition 2 spelling of Mariinskij Theater
-							if (card.edition == 1)
-								state.playerRubles[i] += state.playerAristocrats.get(i).size(); // Gain one ruble per aristocrat card
-							else if (card.edition == 2)
-								state.playerPoints[i] += state.playerAristocrats.get(i).size(); // Gain one point per aristocrat card
+						else if (card.name.startsWith("Mariinskij")) {
+							// Score one point per aristocrat card
+							state.playerPoints[i] += state.playerAristocrats.get(i).size();
 						}
 						// If the card is a Pub, there is a Pub pseudo-phase next.
 						if (card.name.equals("Pub")) {
@@ -100,6 +98,7 @@ public class SPPassAction extends SPAction {
 				state.playerTurn = state.startingPlayer[state.phase]; // reset player turn to starting player for trading phase
 			}
 			else if (state.phase == SPState.TRADING) { // End of trading phase
+				state.round++; // increment round
 				// Check for end of game
 				boolean gameOver = false;
 				// If any deck is empty, the game ends
@@ -173,6 +172,59 @@ public class SPPassAction extends SPAction {
 
 	@Override
 	public String toString() {
-		return String.format("Player %d passes.", state.playerTurn + 1);
+		return String.format("Player %d passes.", player + 1);
 	}
+
+	public boolean isChanceAction() {
+
+		// Check for end of phase
+		for (int i = 0; i < state.playerPassed.length; i++) {
+			if (i != player && !state.playerPassed[i]) {
+				return false; // another player has not passed, so this is not a chance action
+			}
+		}
+
+		if (state.phase == SPState.WORKER) { // End of worker phase
+			// The building deck isn't empty and the market isn't full.
+			if (!state.buildingDeck.isEmpty() && state.upperCardRow.size() + state.lowerCardRow.size() < SPState.MARKET_SIZE) {
+				return true; // passing will lead to a chance action of drawing from the worker deck
+			}
+		}
+		else if (state.phase == SPState.BUILDING) { // End of building phase
+			for (int i = 0; i < state.numPlayers; i++) {
+				for (SPCard card : state.playerBuildings.get(i)) {
+					// If the card is a Pub, there is a Pub pseudo-phase next.
+					if (card.name.equals("Pub")) {
+						return false; // pub action is next
+					}
+				}
+			}	
+			// No pub, check if the aristocrat deck isn't empty and the market isn't full.
+			if (!state.aristocratDeck.isEmpty() && state.upperCardRow.size() + state.lowerCardRow.size() < SPState.MARKET_SIZE) {
+				return true; // passing will lead to a chance action of drawing from the worker deck
+			}
+		}
+		else if (state.phase == SPState.ARISTOCRAT) { // End of aristocrat phase
+			// check if the trading deck isn't empty and the market isn't full.
+			if (!state.tradingDeck.isEmpty() && state.upperCardRow.size() + state.lowerCardRow.size() < SPState.MARKET_SIZE) {
+				return true; // passing will lead to a chance action of drawing from the worker deck
+			}
+		}
+		else if (state.phase == SPState.TRADING) { // End of trading phase
+				
+			// Check for end of game
+			// If any deck is empty, the game ends
+			if (state.workerDeck.isEmpty() || state.buildingDeck.isEmpty() || 
+				state.aristocratDeck.isEmpty() || state.tradingDeck.isEmpty()) {
+				return false; // game over, no chance action
+			}
+
+			// The worker deck isn't empty and the upper market row isn't full.
+			if (!state.workerDeck.isEmpty() && state.upperCardRow.size() < SPState.MARKET_SIZE) {
+				return true;
+			}
+		} 
+		return false; // passing is not a chance action
+	}
+		
 }

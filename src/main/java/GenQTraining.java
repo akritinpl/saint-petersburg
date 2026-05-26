@@ -72,7 +72,7 @@ public class GenQTraining {
         try (PrintWriter writer = new PrintWriter(new FileWriter(filename))) {
             writer.println(generator.getCSVHeader());
             for (int i = 0; i < numGames; i++) {
-                SPGameTranscript transcript = SPSimulateGame.simulateGame(new SPMCTSPlayer(), new SPMCTSPlayer());
+                SPGameTranscript transcript = SPSimulateGame.simulateGame(new SPMCTSPlayer(), new AiDanExpectiminimaxPlayer());
                 writer.print(generator.getCSVRows(transcript));
                 
                 // Progress indicator

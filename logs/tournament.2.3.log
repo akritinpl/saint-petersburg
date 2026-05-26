@@ -1,0 +1,3427 @@
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Shepherd (w5), Gold Miner (w4), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Gold Miner from the upper card row for 4 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    21 (3, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Shepherd (w5), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Shepherd from the upper card row for 5 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    21 (3, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    20 (3, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Shepherd from the upper card row for 5 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    20 (3, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Fur Trapper from the upper card row for 6 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    14 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    14 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Hospital (b14), Hospital (b14), Potjomkin's Village (bpo), Firehouse (b11), Library (b17), Firehouse (b11), Customs House (b8), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Hospital (b14), Hospital (b14), Potjomkin's Village (bpo), Firehouse (b11), Library (b17), Firehouse (b11), Customs House (b8), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 adds Hospital to their hand from the upper card row.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Hospital (b14), Potjomkin's Village (bpo), Firehouse (b11), Library (b17), Firehouse (b11), Customs House (b8), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: Hospital (b14)
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Hospital (b14), Potjomkin's Village (bpo), Firehouse (b11), Library (b17), Firehouse (b11), Customs House (b8), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: Hospital (b14)
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Hospital (b14), Potjomkin's Village (bpo), Firehouse (b11), Library (b17), Firehouse (b11), Customs House (b8), Theater (b20), Mistress of Ceremonies (a18)
+Lower Card Row: 
+
+Player 1:
+Hand: Hospital (b14)
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Mistress of Ceremonies from the upper card row for 18 rubles.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 3)	     4 (6, 0, 6)	          1	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Hospital (b14), Potjomkin's Village (bpo), Firehouse (b11), Library (b17), Firehouse (b11), Customs House (b8), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: Hospital (b14)
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: Mistress of Ceremonies (a18)
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 3)	     4 (6, 0, 6)	          1	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Hospital (b14), Potjomkin's Village (bpo), Firehouse (b11), Library (b17), Firehouse (b11), Customs House (b8), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: Hospital (b14)
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: Mistress of Ceremonies (a18)
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Trading, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     3 (0, 0, 3)	    10 (6, 0, 6)	          1	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 29
+
+Upper Card Row: Hospital (b14), Potjomkin's Village (bpo), Firehouse (b11), Library (b17), Firehouse (b11), Customs House (b8), Theater (b20), Tax Man (ta16)
+Lower Card Row: 
+
+Player 1:
+Hand: Hospital (b14)
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: Mistress of Ceremonies (a18)
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2 game timer expired.
+Time Taken (ms): 
+Player 1: 862
+Player 2: 862
+PLAYER 1 WINS
+-----------------------------------------------------------------------------------
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Gold Miner (w4), Lumberjack (w3), Lumberjack (w3), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Lumberjack from the upper card row for 3 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Gold Miner (w4), Lumberjack (w3), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Lumberjack from the upper card row for 3 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Gold Miner (w4), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Gold Miner from the upper card row for 4 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Shepherd from the upper card row for 5 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    17 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    17 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Customs House (b8), Library (b17), Potjomkin's Village (bpo), Pub (bpu), Hospital (b14), Hospital (b14), Market (b5), Firehouse (b11)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 adds Customs House to their hand from the upper card row.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Library (b17), Potjomkin's Village (bpo), Pub (bpu), Hospital (b14), Hospital (b14), Market (b5), Firehouse (b11)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8)
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Library (b17), Potjomkin's Village (bpo), Pub (bpu), Hospital (b14), Hospital (b14), Market (b5), Firehouse (b11)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8)
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Library (b17), Potjomkin's Village (bpo), Pub (bpu), Hospital (b14), Hospital (b14), Market (b5), Firehouse (b11), Warehouse Manager (a10)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8)
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Warehouse Manager from the upper card row for 10 rubles.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    13 (6, 0, 3)	          1	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Library (b17), Potjomkin's Village (bpo), Pub (bpu), Hospital (b14), Hospital (b14), Market (b5), Firehouse (b11)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8)
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: Warehouse Manager (a10)
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    13 (6, 0, 3)	          1	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Library (b17), Potjomkin's Village (bpo), Pub (bpu), Hospital (b14), Hospital (b14), Market (b5), Firehouse (b11)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8)
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: Warehouse Manager (a10)
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Trading, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 3)	          1	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 29
+
+Upper Card Row: Library (b17), Potjomkin's Village (bpo), Pub (bpu), Hospital (b14), Hospital (b14), Market (b5), Firehouse (b11), Czar (ta24)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8)
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: Warehouse Manager (a10)
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Trading, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 3)	          1	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 29
+
+Upper Card Row: Library (b17), Potjomkin's Village (bpo), Pub (bpu), Hospital (b14), Hospital (b14), Market (b5), Firehouse (b11), Czar (ta24)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8)
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: Warehouse Manager (a10)
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 adds Library to their hand from the upper card row.
+
+Round: 1, Phase: Trading, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 3)	          1	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 29
+
+Upper Card Row: Potjomkin's Village (bpo), Pub (bpu), Hospital (b14), Hospital (b14), Market (b5), Firehouse (b11), Czar (ta24)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8), Library (b17)
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: Warehouse Manager (a10)
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2 game timer expired.
+Time Taken (ms): 
+Player 1: 1640
+Player 2: 1640
+PLAYER 1 WINS
+-----------------------------------------------------------------------------------
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Shepherd (w5), Fur Trapper (w6), Ship Builder (w7), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Shepherd from the upper card row for 5 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    20 (3, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Ship Builder (w7), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Shepherd from the upper card row for 5 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    20 (3, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    20 (3, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Ship Builder (w7)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Fur Trapper from the upper card row for 6 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    20 (3, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    14 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Ship Builder (w7)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Ship Builder from the upper card row for 7 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    13 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    14 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    13 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    14 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    19 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Warehouse (bw), Observatory (bo), Firehouse (b11), Academy (b23), Hospital (b14), Customs House (b8), Market (b5), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    19 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Warehouse (bw), Observatory (bo), Firehouse (b11), Academy (b23), Hospital (b14), Customs House (b8), Market (b5), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Customs House from the upper card row for 8 rubles.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 2, 0)	    11 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Warehouse (bw), Observatory (bo), Firehouse (b11), Academy (b23), Hospital (b14), Market (b5), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: Customs House (b8)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 2, 0)	    11 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Warehouse (bw), Observatory (bo), Firehouse (b11), Academy (b23), Hospital (b14), Market (b5), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: Customs House (b8)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     2 (0, 2, 0)	    11 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Warehouse (bw), Observatory (bo), Firehouse (b11), Academy (b23), Hospital (b14), Market (b5), Theater (b20), Author (a4)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: Customs House (b8)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Author from the upper card row for 4 rubles.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     2 (0, 2, 0)	     7 (6, 0, 1)	          1	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Warehouse (bw), Observatory (bo), Firehouse (b11), Academy (b23), Hospital (b14), Market (b5), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: Customs House (b8)
+Aristocrats: Author (a4)
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     2 (0, 2, 0)	     7 (6, 0, 1)	          1	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Warehouse (bw), Observatory (bo), Firehouse (b11), Academy (b23), Hospital (b14), Market (b5), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: Customs House (b8)
+Aristocrats: Author (a4)
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 adds Warehouse to their hand from the upper card row.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     2 (0, 2, 0)	     7 (6, 0, 1)	          1	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Observatory (bo), Firehouse (b11), Academy (b23), Hospital (b14), Market (b5), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: Warehouse (bw)
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: Customs House (b8)
+Aristocrats: Author (a4)
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2 game timer expired.
+Time Taken (ms): 
+Player 1: 595
+Player 2: 595
+PLAYER 1 WINS
+-----------------------------------------------------------------------------------
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Gold Miner (w4), Ship Builder (w7), Gold Miner (w4)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Gold Miner from the upper card row for 4 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    21 (3, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Ship Builder (w7), Gold Miner (w4)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Gold Miner from the upper card row for 4 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    21 (3, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    21 (3, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Ship Builder (w7)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Fur Trapper from the upper card row for 6 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    21 (3, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    15 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Ship Builder (w7)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Ship Builder from the upper card row for 7 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    14 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    15 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    14 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    15 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    21 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Observatory (bo), Customs House (b8), Theater (b20), Customs House (b8), Pub (bpu), Library (b17), Hospital (b14), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    21 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Observatory (bo), Customs House (b8), Theater (b20), Customs House (b8), Pub (bpu), Library (b17), Hospital (b14), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 adds Observatory to their hand from the upper card row.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    21 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Customs House (b8), Theater (b20), Customs House (b8), Pub (bpu), Library (b17), Hospital (b14), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: Observatory (bo)
+Workers: Gold Miner (w4), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    21 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Customs House (b8), Theater (b20), Customs House (b8), Pub (bpu), Library (b17), Hospital (b14), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: Observatory (bo)
+Workers: Gold Miner (w4), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    21 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Customs House (b8), Theater (b20), Customs House (b8), Pub (bpu), Library (b17), Hospital (b14), Theater (b20), Author (a4)
+Lower Card Row: 
+
+Player 1:
+Hand: Observatory (bo)
+Workers: Gold Miner (w4), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Author from the upper card row for 4 rubles.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 1)	          1	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    21 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Customs House (b8), Theater (b20), Customs House (b8), Pub (bpu), Library (b17), Hospital (b14), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: Observatory (bo)
+Workers: Gold Miner (w4), Ship Builder (w7)
+Buildings: 
+Aristocrats: Author (a4)
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 1)	          1	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    21 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Customs House (b8), Theater (b20), Customs House (b8), Pub (bpu), Library (b17), Hospital (b14), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: Observatory (bo)
+Workers: Gold Miner (w4), Ship Builder (w7)
+Buildings: 
+Aristocrats: Author (a4)
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Pub from the upper card row for 1 ruble.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    15 (6, 0, 1)	          1	Aristocrat, Trading
+     2	     0 (0, 0, 0)	    21 (6, 0, 0)	          0	Worker, Building
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Customs House (b8), Theater (b20), Customs House (b8), Library (b17), Hospital (b14), Theater (b20)
+Lower Card Row: 
+
+Player 1:
+Hand: Observatory (bo)
+Workers: Gold Miner (w4), Ship Builder (w7)
+Buildings: Pub (bpu)
+Aristocrats: Author (a4)
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2 game timer expired.
+Time Taken (ms): 
+Player 1: 803
+Player 2: 803
+PLAYER 1 WINS
+-----------------------------------------------------------------------------------
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Lumberjack (w3), Ship Builder (w7), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Lumberjack from the upper card row for 3 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Ship Builder (w7), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Shepherd from the upper card row for 5 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    20 (3, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Ship Builder (w7)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 1 adds Fur Trapper to their hand from the upper card row.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    20 (3, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Ship Builder (w7)
+Lower Card Row: 
+
+Player 1:
+Hand: Fur Trapper (w6)
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Ship Builder from the upper card row for 7 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    13 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: Fur Trapper (w6)
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Fur Trapper from their hand for 6 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    13 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    13 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    19 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Pub (bpu), Academy (b23), Market (b5), Library (b17), Observatory (bo), Library (b17), Market (b5), Customs House (b8)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    19 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Pub (bpu), Academy (b23), Market (b5), Library (b17), Observatory (bo), Library (b17), Market (b5), Customs House (b8)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 1 adds Pub to their hand from the upper card row.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    19 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Academy (b23), Market (b5), Library (b17), Observatory (bo), Library (b17), Market (b5), Customs House (b8)
+Lower Card Row: 
+
+Player 1:
+Hand: Pub (bpu)
+Workers: Lumberjack (w3), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    19 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Academy (b23), Market (b5), Library (b17), Observatory (bo), Library (b17), Market (b5), Customs House (b8)
+Lower Card Row: 
+
+Player 1:
+Hand: Pub (bpu)
+Workers: Lumberjack (w3), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    19 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Academy (b23), Market (b5), Library (b17), Observatory (bo), Library (b17), Market (b5), Customs House (b8), Administrator (a7)
+Lower Card Row: 
+
+Player 1:
+Hand: Pub (bpu)
+Workers: Lumberjack (w3), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Administrator from the upper card row for 7 rubles.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    15 (6, 0, 2)	          1	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    19 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Academy (b23), Market (b5), Library (b17), Observatory (bo), Library (b17), Market (b5), Customs House (b8)
+Lower Card Row: 
+
+Player 1:
+Hand: Pub (bpu)
+Workers: Lumberjack (w3), Fur Trapper (w6)
+Buildings: 
+Aristocrats: Administrator (a7)
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    15 (6, 0, 2)	          1	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    19 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Academy (b23), Market (b5), Library (b17), Observatory (bo), Library (b17), Market (b5), Customs House (b8)
+Lower Card Row: 
+
+Player 1:
+Hand: Pub (bpu)
+Workers: Lumberjack (w3), Fur Trapper (w6)
+Buildings: 
+Aristocrats: Administrator (a7)
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Trading, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    17 (6, 0, 2)	          1	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    19 (6, 0, 0)	          0	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 29
+
+Upper Card Row: Academy (b23), Market (b5), Library (b17), Observatory (bo), Library (b17), Market (b5), Customs House (b8), St. Isaac's Cathedral (tb15)
+Lower Card Row: 
+
+Player 1:
+Hand: Pub (bpu)
+Workers: Lumberjack (w3), Fur Trapper (w6)
+Buildings: 
+Aristocrats: Administrator (a7)
+
+Player 2:
+Hand: 
+Workers: Shepherd (w5), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+Player 2 game timer expired.
+Time Taken (ms): 
+Player 1: 691
+Player 2: 691
+PLAYER 1 WINS
+-----------------------------------------------------------------------------------
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Lumberjack (w3), Gold Miner (w4), Gold Miner (w4), Gold Miner (w4)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Lumberjack from the upper card row for 3 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Gold Miner (w4), Gold Miner (w4), Gold Miner (w4)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Gold Miner from the upper card row for 4 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    21 (3, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Gold Miner (w4), Gold Miner (w4)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Gold Miner from the upper card row for 4 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    21 (3, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Gold Miner (w4)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Gold Miner from the upper card row for 3 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Library (b17), Academy (b23), Market (b5), Pub (bpu), Observatory (bo), Warehouse (bw), Hospital (b14), Customs House (b8)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Library (b17), Academy (b23), Market (b5), Pub (bpu), Observatory (bo), Warehouse (bw), Hospital (b14), Customs House (b8)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Library (b17), Academy (b23), Market (b5), Pub (bpu), Observatory (bo), Warehouse (bw), Hospital (b14), Customs House (b8)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Pub from the upper card row for 1 ruble.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Library (b17), Academy (b23), Market (b5), Observatory (bo), Warehouse (bw), Hospital (b14), Customs House (b8)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Gold Miner (w4)
+Buildings: Pub (bpu)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Library (b17), Academy (b23), Market (b5), Observatory (bo), Warehouse (bw), Hospital (b14), Customs House (b8)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Gold Miner (w4)
+Buildings: Pub (bpu)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Trading, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 29
+
+Upper Card Row: Library (b17), Academy (b23), Market (b5), Observatory (bo), Warehouse (bw), Hospital (b14), Customs House (b8), Fur Shop (tw10)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Gold Miner (w4)
+Buildings: Pub (bpu)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Trading, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 29
+
+Upper Card Row: Library (b17), Academy (b23), Market (b5), Observatory (bo), Warehouse (bw), Hospital (b14), Customs House (b8), Fur Shop (tw10)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Gold Miner (w4), Gold Miner (w4)
+Buildings: Pub (bpu)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 adds Library to their hand from the upper card row.
+
+Round: 1, Phase: Trading, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 29
+
+Upper Card Row: Academy (b23), Market (b5), Observatory (bo), Warehouse (bw), Hospital (b14), Customs House (b8), Fur Shop (tw10)
+Lower Card Row: 
+
+Player 1:
+Hand: Library (b17)
+Workers: Gold Miner (w4), Gold Miner (w4)
+Buildings: Pub (bpu)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2 game timer expired.
+Time Taken (ms): 
+Player 1: 857
+Player 2: 857
+PLAYER 1 WINS
+-----------------------------------------------------------------------------------
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Shepherd (w5), Lumberjack (w3), Gold Miner (w4), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Lumberjack from the upper card row for 3 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Shepherd (w5), Gold Miner (w4), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Gold Miner from the upper card row for 4 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    21 (3, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Shepherd (w5), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Shepherd from the upper card row for 5 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    17 (6, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    21 (3, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Shepherd from the upper card row for 5 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    17 (6, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    16 (6, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    17 (6, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    16 (6, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Potjomkin's Village (bpo), Library (b17), Library (b17), Observatory (bo), Customs House (b8), Firehouse (b11), Customs House (b8), Market (b5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Potjomkin's Village (bpo), Library (b17), Library (b17), Observatory (bo), Customs House (b8), Firehouse (b11), Customs House (b8), Market (b5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Potjomkin's Village (bpo), Library (b17), Library (b17), Observatory (bo), Customs House (b8), Firehouse (b11), Customs House (b8), Market (b5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Potjomkin's Village (bpo), Library (b17), Library (b17), Observatory (bo), Customs House (b8), Firehouse (b11), Customs House (b8), Market (b5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 1 adds Potjomkin's Village to their hand from the upper card row.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Library (b17), Library (b17), Observatory (bo), Customs House (b8), Firehouse (b11), Customs House (b8), Market (b5)
+Lower Card Row: 
+
+Player 1:
+Hand: Potjomkin's Village (bpo)
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Library (b17), Library (b17), Observatory (bo), Customs House (b8), Firehouse (b11), Customs House (b8), Market (b5)
+Lower Card Row: 
+
+Player 1:
+Hand: Potjomkin's Village (bpo)
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Trading, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    23 (6, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 29
+
+Upper Card Row: Library (b17), Library (b17), Observatory (bo), Customs House (b8), Firehouse (b11), Customs House (b8), Market (b5), Hermitage (tb18)
+Lower Card Row: 
+
+Player 1:
+Hand: Potjomkin's Village (bpo)
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Potjomkin's Village from their hand for 2 rubles.
+
+Round: 1, Phase: Trading, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    21 (6, 0, 0)	          0	Worker, Trading
+     2	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Building, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 29
+
+Upper Card Row: Library (b17), Library (b17), Observatory (bo), Customs House (b8), Firehouse (b11), Customs House (b8), Market (b5), Hermitage (tb18)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Shepherd (w5)
+Buildings: Potjomkin's Village (bpo)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2 game timer expired.
+Time Taken (ms): 
+Player 1: 855
+Player 2: 855
+PLAYER 1 WINS
+-----------------------------------------------------------------------------------
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Gold Miner (w4), Shepherd (w5), Lumberjack (w3)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Lumberjack from the upper card row for 3 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Gold Miner (w4), Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Shepherd from the upper card row for 5 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    20 (3, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Gold Miner (w4)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Gold Miner from the upper card row for 4 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    20 (3, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Fur Trapper from the upper card row for 6 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    14 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    14 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Customs House (b8), Theater (b20), Observatory (bo), Theater (b20), Market (b5), Customs House (b8), Market (b5), Firehouse (b11)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 adds Customs House to their hand from the upper card row.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Theater (b20), Observatory (bo), Theater (b20), Market (b5), Customs House (b8), Market (b5), Firehouse (b11)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8)
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Theater (b20), Observatory (bo), Theater (b20), Market (b5), Customs House (b8), Market (b5), Firehouse (b11)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8)
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    20 (6, 0, 0)	          0	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Theater (b20), Observatory (bo), Theater (b20), Market (b5), Customs House (b8), Market (b5), Firehouse (b11), Author (a4)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8)
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Author from the upper card row for 4 rubles.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 1)	          1	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Theater (b20), Observatory (bo), Theater (b20), Market (b5), Customs House (b8), Market (b5), Firehouse (b11)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8)
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: Author (a4)
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 1)	          1	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Theater (b20), Observatory (bo), Theater (b20), Market (b5), Customs House (b8), Market (b5), Firehouse (b11)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8)
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: Author (a4)
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 adds Theater to their hand from the upper card row.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 1)	          1	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Observatory (bo), Theater (b20), Market (b5), Customs House (b8), Market (b5), Firehouse (b11)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8), Theater (b20)
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: Author (a4)
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    16 (6, 0, 1)	          1	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Observatory (bo), Theater (b20), Market (b5), Customs House (b8), Market (b5), Firehouse (b11)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8), Theater (b20)
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: Author (a4)
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Trading, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    17 (6, 0, 1)	          1	Building, Aristocrat
+     2	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 28
+
+Upper Card Row: Observatory (bo), Theater (b20), Market (b5), Customs House (b8), Market (b5), Firehouse (b11), Senator (ta12), Peterhof (tb14)
+Lower Card Row: 
+
+Player 1:
+Hand: Customs House (b8), Theater (b20)
+Workers: Shepherd (w5), Fur Trapper (w6)
+Buildings: 
+Aristocrats: Author (a4)
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2 game timer expired.
+Time Taken (ms): 
+Player 1: 876
+Player 2: 876
+PLAYER 1 WINS
+-----------------------------------------------------------------------------------
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Lumberjack (w3), Fur Trapper (w6), Ship Builder (w7), Czar and Carpenter (w8)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Lumberjack from the upper card row for 3 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Fur Trapper (w6), Ship Builder (w7), Czar and Carpenter (w8)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+> Player 1 adds Fur Trapper to their hand from the upper card row.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Ship Builder (w7), Czar and Carpenter (w8)
+Lower Card Row: 
+
+Player 1:
+Hand: Fur Trapper (w6)
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Ship Builder from the upper card row for 7 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    15 (6, 0, 0)	          0	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Czar and Carpenter (w8)
+Lower Card Row: 
+
+Player 1:
+Hand: Fur Trapper (w6)
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Czar and Carpenter from the upper card row for 8 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    17 (3, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    15 (6, 0, 0)	          0	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: Fur Trapper (w6)
+Workers: Czar and Carpenter (w8)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    17 (3, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    15 (6, 0, 0)	          0	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: Fur Trapper (w6)
+Workers: Czar and Carpenter (w8)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Fur Trapper from their hand for 6 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    11 (6, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    15 (6, 0, 0)	          0	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Czar and Carpenter (w8), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    11 (6, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    15 (6, 0, 0)	          0	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Czar and Carpenter (w8), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    17 (6, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    21 (6, 0, 0)	          0	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Academy (b23), Library (b17), Market (b5), Potjomkin's Village (bpo), Library (b17), Market (b5), Hospital (b14), Warehouse (bw)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Czar and Carpenter (w8), Fur Trapper (w6)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Library from the upper card row for 17 rubles.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 5, 0)	     0 (6, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    21 (6, 0, 0)	          0	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Academy (b23), Market (b5), Potjomkin's Village (bpo), Library (b17), Market (b5), Hospital (b14), Warehouse (bw)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Czar and Carpenter (w8), Fur Trapper (w6)
+Buildings: Library (b17)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 5, 0)	     0 (6, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    21 (6, 0, 0)	          0	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Academy (b23), Market (b5), Potjomkin's Village (bpo), Library (b17), Market (b5), Hospital (b14), Warehouse (bw)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Czar and Carpenter (w8), Fur Trapper (w6)
+Buildings: Library (b17)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     5 (0, 5, 0)	     0 (6, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    21 (6, 0, 0)	          0	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Academy (b23), Market (b5), Potjomkin's Village (bpo), Library (b17), Market (b5), Hospital (b14), Warehouse (bw), Secretary (a12)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Czar and Carpenter (w8), Fur Trapper (w6)
+Buildings: Library (b17)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Secretary from the upper card row for 12 rubles.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     5 (0, 5, 0)	     0 (6, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	     9 (6, 0, 4)	          1	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Academy (b23), Market (b5), Potjomkin's Village (bpo), Library (b17), Market (b5), Hospital (b14), Warehouse (bw)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Czar and Carpenter (w8), Fur Trapper (w6)
+Buildings: Library (b17)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: Secretary (a12)
+
+> Player 1 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     5 (0, 5, 0)	     0 (6, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	     9 (6, 0, 4)	          1	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Academy (b23), Market (b5), Potjomkin's Village (bpo), Library (b17), Market (b5), Hospital (b14), Warehouse (bw)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Czar and Carpenter (w8), Fur Trapper (w6)
+Buildings: Library (b17)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: Secretary (a12)
+
+> Player 2 passes.
+
+Round: 1, Phase: Trading, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     5 (0, 5, 0)	     0 (6, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    13 (6, 0, 4)	          1	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 29
+
+Upper Card Row: Academy (b23), Market (b5), Potjomkin's Village (bpo), Library (b17), Market (b5), Hospital (b14), Warehouse (bw), Weaving Mill (tw8)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Czar and Carpenter (w8), Fur Trapper (w6)
+Buildings: Library (b17)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: Secretary (a12)
+
+> Player 1 passes.
+
+Round: 1, Phase: Trading, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     5 (0, 5, 0)	     0 (6, 0, 0)	          0	Building, Trading
+     2	     0 (0, 0, 0)	    13 (6, 0, 4)	          1	Worker, Aristocrat
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 29
+
+Upper Card Row: Academy (b23), Market (b5), Potjomkin's Village (bpo), Library (b17), Market (b5), Hospital (b14), Warehouse (bw), Weaving Mill (tw8)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Czar and Carpenter (w8), Fur Trapper (w6)
+Buildings: Library (b17)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: Secretary (a12)
+
+> Player 2 passes.
+
+Round: 2, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     5 (0, 5, 0)	     0 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    13 (6, 0, 4)	          1	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 29
+
+Upper Card Row: 
+Lower Card Row: Academy (b23), Market (b5), Potjomkin's Village (bpo), Library (b17), Market (b5), Hospital (b14), Warehouse (bw), Weaving Mill (tw8)
+
+Player 1:
+Hand: 
+Workers: Czar and Carpenter (w8), Fur Trapper (w6)
+Buildings: Library (b17)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: Secretary (a12)
+
+> Player 1 passes.
+
+Round: 2, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     5 (0, 5, 0)	     0 (6, 0, 0)	          0	Worker, Aristocrat
+     2	     0 (0, 0, 0)	    13 (6, 0, 4)	          1	Building, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 29
+
+Upper Card Row: 
+Lower Card Row: Academy (b23), Market (b5), Potjomkin's Village (bpo), Library (b17), Market (b5), Hospital (b14), Warehouse (bw), Weaving Mill (tw8)
+
+Player 1:
+Hand: 
+Workers: Czar and Carpenter (w8), Fur Trapper (w6)
+Buildings: Library (b17)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Lumberjack (w3), Ship Builder (w7)
+Buildings: 
+Aristocrats: Secretary (a12)
+
+Player 2 game timer expired.
+Time Taken (ms): 
+Player 1: 286
+Player 2: 286
+PLAYER 1 WINS
+-----------------------------------------------------------------------------------
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Gold Miner (w4), Shepherd (w5), Lumberjack (w3), Gold Miner (w4)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Lumberjack from the upper card row for 3 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    25 (0, 0, 0)	          0	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Gold Miner (w4), Shepherd (w5), Gold Miner (w4)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: 
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Gold Miner from the upper card row for 4 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    22 (3, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    21 (3, 0, 0)	          0	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Shepherd (w5), Gold Miner (w4)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Gold Miner from the upper card row for 4 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    21 (3, 0, 0)	          0	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Shepherd (w5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Shepherd from the upper card row for 5 rubles.
+
+Round: 1, Phase: Worker, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    16 (6, 0, 0)	          0	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Worker, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    18 (6, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    16 (6, 0, 0)	          0	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 28, Aristocrat: 27, Trading: 30
+
+Upper Card Row: 
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 0, 0)	    24 (6, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Potjomkin's Village (bpo), Customs House (b8), Library (b17), Market (b5), Theater (b20), Theater (b20), Hospital (b14), Market (b5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: 
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 1 buys Theater from the upper card row for 20 rubles.
+
+Round: 1, Phase: Building, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 6, 0)	     4 (6, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Potjomkin's Village (bpo), Customs House (b8), Library (b17), Market (b5), Theater (b20), Hospital (b14), Market (b5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: Theater (b20)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 2 passes.
+
+Round: 1, Phase: Building, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     0 (0, 6, 0)	     4 (6, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 27, Trading: 30
+
+Upper Card Row: Potjomkin's Village (bpo), Customs House (b8), Library (b17), Market (b5), Theater (b20), Hospital (b14), Market (b5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: Theater (b20)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 1 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     6 (0, 6, 0)	     4 (6, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    22 (6, 0, 0)	          0	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Potjomkin's Village (bpo), Customs House (b8), Library (b17), Market (b5), Theater (b20), Hospital (b14), Market (b5), Warehouse Manager (a10)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: Theater (b20)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: 
+
+> Player 2 buys Warehouse Manager from the upper card row for 10 rubles.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     6 (0, 6, 0)	     4 (6, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    12 (6, 0, 3)	          1	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Potjomkin's Village (bpo), Customs House (b8), Library (b17), Market (b5), Theater (b20), Hospital (b14), Market (b5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: Theater (b20)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: Warehouse Manager (a10)
+
+> Player 1 buys Potjomkin's Village from the upper card row for 2 rubles.
+
+Round: 1, Phase: Aristocrat, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     6 (0, 6, 0)	     2 (6, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    12 (6, 0, 3)	          1	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Customs House (b8), Library (b17), Market (b5), Theater (b20), Hospital (b14), Market (b5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: Theater (b20), Potjomkin's Village (bpo)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: Warehouse Manager (a10)
+
+> Player 2 passes.
+
+Round: 1, Phase: Aristocrat, Player Turn: 1
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     6 (0, 6, 0)	     2 (6, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    12 (6, 0, 3)	          1	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 30
+
+Upper Card Row: Customs House (b8), Library (b17), Market (b5), Theater (b20), Hospital (b14), Market (b5)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: Theater (b20), Potjomkin's Village (bpo)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: Warehouse Manager (a10)
+
+> Player 1 passes.
+
+Round: 1, Phase: Trading, Player Turn: 2
+Player	Points (per phase)	Rubles (per phase)	Aristocrats	Starting Phases
+     1	     6 (0, 6, 0)	     2 (6, 0, 0)	          0	Worker, Building
+     2	     0 (0, 0, 0)	    15 (6, 0, 3)	          1	Aristocrat, Trading
+Deck Sizes: Worker: 27, Building: 20, Aristocrat: 26, Trading: 28
+
+Upper Card Row: Customs House (b8), Library (b17), Market (b5), Theater (b20), Hospital (b14), Market (b5), Fur Shop (tw10), Bank (tb13)
+Lower Card Row: 
+
+Player 1:
+Hand: 
+Workers: Lumberjack (w3), Gold Miner (w4)
+Buildings: Theater (b20), Potjomkin's Village (bpo)
+Aristocrats: 
+
+Player 2:
+Hand: 
+Workers: Gold Miner (w4), Shepherd (w5)
+Buildings: 
+Aristocrats: Warehouse Manager (a10)
+
+Player 2 game timer expired.
+Time Taken (ms): 
+Player 1: 276
+Player 2: 276
+PLAYER 1 WINS
+-----------------------------------------------------------------------------------
+Player 1 wins: 10
+Player 2 wins: 0
+Player 1 points won: 32
+Player 2 points won: 0
+Player 1 name: AiDanExpectiminimaxPlayer
+Player 2 name: OKTurnBasedFeaturesPlayer
